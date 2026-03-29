@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Representante Paim — Representante Comercial Autônomo de Materiais de Construção e Ferragem no Rio Grande do Sul. Atendendo Gravataí, Porto Alegre e Cachoeirinha." />
+  <meta property="og:title" content="Representante Paim" />
+  <meta property="og:description" content="Seu representante de confiança em materiais de construção e ferragem no RS." />
+  <meta property="og:type" content="website" />
+  <title>Representante Paim — Materiais de Construção e Ferragem | RS</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">PAIM<span class="logo-dot">.</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#sobre" class="nav-link">Sobre</a></li>
+        <li><a href="#marcas" class="nav-link">Marcas</a></li>
+        <li><a href="#segmentos" class="nav-link">Segmentos</a></li>
+        <li><a href="#galeria" class="nav-link">Galeria</a></li>
+        <li><a href="#contato" class="nav-link">Contato</a></li>
+        <li>
+          <a href="https://wa.me/5551991798036" class="btn btn-nav" target="_blank" rel="noopener">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            WhatsApp
+          </a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero">
+    <div class="hero-grid-bg"></div>
+    <div class="hero-content reveal">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Representante Comercial Autônomo — RS
+      </div>
+      <h1 class="hero-title">
+        Conectando marcas<br />
+        <span class="hero-title-gold">de confiança</span><br />
+        ao seu negócio.
+      </h1>
+      <p class="hero-subtitle">
+        Materiais de construção, ferragem e muito mais — com atendimento personalizado,
+        agilidade e as melhores marcas do mercado.
+      </p>
+      <div class="hero-actions">
+        <a href="https://wa.me/5551991798036" class="btn btn-primary" target="_blank" rel="noopener">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          Falar no WhatsApp
+        </a>
+        <a href="#marcas" class="btn btn-outline">Ver marcas</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-number">5+</span>
+          <span class="stat-label">Marcas representadas</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number">3</span>
+          <span class="stat-label">Cidades atendidas</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number">RS</span>
+          <span class="stat-label">Rio Grande do Sul</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual reveal-right">
+      <div class="hero-card-stack">
+        <div class="glow-ring"></div>
+        <div class="hero-emblem">
+          <span class="emblem-text">PAIM<span class="emblem-dot">.</span></span>
+          <span class="emblem-sub">Representante Comercial</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SOBRE ========== -->
+  <section class="sobre" id="sobre">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Quem somos</span>
+        <h2 class="section-title">Sobre o <span class="gold">Representante Paim</span></h2>
+      </div>
+      <div class="sobre-grid">
+        <div class="sobre-text reveal">
+          <p>
+            O <strong>Representante Paim</strong> é um escritório de representação comercial autônomo
+            com atuação focada em materiais de construção, ferragem e produtos de atacado no Rio Grande do Sul.
+          </p>
+          <p>
+            Com sede em <strong>Gravataí</strong> e presença em <strong>Porto Alegre</strong> e
+            <strong>Cachoeirinha</strong>, o objetivo é ser a ponte entre as melhores marcas do
+            mercado e o cliente certo — com agilidade, transparência e atendimento de verdade.
+          </p>
+          <p>
+            Seja você uma construtora, ferragem, agropecuária, bazar ou prestador de serviços,
+            o Representante Paim está pronto para conectar seu negócio às soluções que você precisa.
+          </p>
+          <a href="https://wa.me/5551991798036" class="btn btn-primary btn-sm" target="_blank" rel="noopener">
+            Entrar em contato
+          </a>
+        </div>
+        <div class="sobre-diferenciais">
+          <div class="diferencial-card reveal">
+            <div class="diferencial-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3>Atendimento personalizado</h3>
+            <p>Cada cliente recebe atenção dedicada, com soluções pensadas para o seu segmento e necessidade específica.</p>
+          </div>
+          <div class="diferencial-card reveal">
+            <div class="diferencial-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </div>
+            <h3>Agilidade nas respostas</h3>
+            <p>Cotações e informações entregues rapidamente para que você possa tomar decisões sem esperar.</p>
+          </div>
+          <div class="diferencial-card reveal">
+            <div class="diferencial-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3>Marcas de confiança</h3>
+            <p>Portfólio selecionado com fabricantes reconhecidos no mercado nacional por qualidade e tradição.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cidades -->
+      <div class="cidades-card reveal">
+        <div class="cidades-header">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Região de atuação
+        </div>
+        <div class="cidades-list">
+          <div class="cidade-item">
+            <span class="cidade-dot"></span>
+            <span>Gravataí</span>
+          </div>
+          <div class="cidade-sep">·</div>
+          <div class="cidade-item">
+            <span class="cidade-dot"></span>
+            <span>Porto Alegre</span>
+          </div>
+          <div class="cidade-sep">·</div>
+          <div class="cidade-item">
+            <span class="cidade-dot"></span>
+            <span>Cachoeirinha</span>
+          </div>
+        </div>
+        <span class="cidade-estado">Rio Grande do Sul — RS</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== MARCAS ========== -->
+  <section class="marcas" id="marcas">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Portfólio</span>
+        <h2 class="section-title">Marcas <span class="gold">representadas</span></h2>
+        <p class="section-subtitle">Parceiros selecionados pela qualidade, tradição e reconhecimento no mercado.</p>
+      </div>
+      <div class="marcas-grid">
+
+        <!-- Rainha Metais -->
+        <a href="https://metaisrainha.com.br/" class="marca-card reveal" target="_blank" rel="noopener">
+          <div class="marca-icon">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          </div>
+          <div class="marca-info">
+            <h3 class="marca-nome">Rainha Metais</h3>
+            <p class="marca-desc">Metais sanitários, torneiras, chuveiros e complementos para construção com design e durabilidade.</p>
+            <span class="marca-tag">Metais Sanitários</span>
+          </div>
+          <div class="marca-arrow">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+          </div>
+        </a>
+
+        <!-- Durin -->
+        <a href="https://durin.com.br/br/" class="marca-card reveal" target="_blank" rel="noopener">
+          <div class="marca-icon">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2H2v10l9.29 9.29c.94.94 2.48.94 3.42 0l6.58-6.58c.94-.94.94-2.48 0-3.42L12 2z"/><path d="M7 7h.01"/></svg>
+          </div>
+          <div class="marca-info">
+            <h3 class="marca-nome">Durin</h3>
+            <p class="marca-desc">Indústria de plásticos com mais de 3.200 produtos para construção, casa e jardim, irrigação, acabamento e decoração. Soluções plásticas para todas as fases da obra.</p>
+            <span class="marca-tag">Plásticos · Construção</span>
+          </div>
+          <div class="marca-arrow">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+          </div>
+        </a>
+
+        <!-- Martins -->
+        <a href="https://www.martinsatacado.com.br/" class="marca-card reveal" target="_blank" rel="noopener">
+          <div class="marca-icon">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          </div>
+          <div class="marca-info">
+            <h3 class="marca-nome">Martins</h3>
+            <p class="marca-desc">Distribuição e atacado com portfólio amplo para varejistas, lojistas e revendedores de diversas categorias.</p>
+            <span class="marca-tag">Distribuição · Atacado</span>
+          </div>
+          <div class="marca-arrow">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+          </div>
+        </a>
+
+        <!-- Fiolux -->
+        <a href="https://fiolux.com.br/" class="marca-card reveal" target="_blank" rel="noopener">
+          <div class="marca-icon">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          </div>
+          <div class="marca-info">
+            <h3 class="marca-nome">Fiolux</h3>
+            <p class="marca-desc">Transformadores, extensões e filtros de linha com qualidade e segurança para uso residencial, comercial e industrial.</p>
+            <span class="marca-tag">Transformadores · Extensões · Filtros</span>
+          </div>
+          <div class="marca-arrow">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+          </div>
+        </a>
+
+        <!-- Brasforma -->
+        <a href="https://brasforma.com.br/pt/home/" class="marca-card reveal" target="_blank" rel="noopener">
+          <div class="marca-icon">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg>
+          </div>
+          <div class="marca-info">
+            <h3 class="marca-nome">Brasforma</h3>
+            <p class="marca-desc">Suportes para TV, monitor e micro-ondas, mão francesa, prateleiras e linha completa de organização para o lar e o comércio.</p>
+            <span class="marca-tag">Suportes · Prateleiras · Organização</span>
+          </div>
+          <div class="marca-arrow">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+          </div>
+        </a>
+
+        <!-- Card Catálogos -->
+        <div class="marca-card marca-cta marca-catalogos reveal" id="abrirCatalogos">
+          <div class="marca-cta-content">
+            <div class="catalogos-icon">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+            </div>
+            <span class="cta-label">Acesso rápido</span>
+            <h3>Catálogos Digitais</h3>
+            <p class="catalogos-sub">Consulte os catálogos completos de todas as marcas representadas.</p>
+            <button class="btn btn-primary btn-sm" id="btnAbrirCatalogos">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+              Ver catálogos
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== MODAL CATÁLOGOS ========== -->
+  <div class="modal-overlay" id="modalCatalogos" role="dialog" aria-modal="true" aria-label="Catálogos Digitais">
+    <div class="modal-container">
+      <div class="modal-header">
+        <div>
+          <span class="section-tag" style="margin-bottom:8px;display:inline-block;">Acesso rápido</span>
+          <h2 class="modal-title">Catálogos <span class="gold">Digitais</span></h2>
+          <p class="modal-subtitle">Clique na marca para acessar o catálogo completo de produtos.</p>
+        </div>
+        <button class="modal-close" id="fecharCatalogos" aria-label="Fechar">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="modal-grid">
+
+        <!-- Rainha Metais -->
+        <a href="https://drive.google.com/file/d/1cMuxlGLcS4TmDQYN6GN4Kvfbwei1wC6t/view?usp=sharing" class="cat-card" target="_blank" rel="noopener">
+          <div class="cat-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          </div>
+          <div class="cat-info">
+            <h3>Rainha Metais</h3>
+            <span class="cat-tag">Metais Sanitários</span>
+          </div>
+          <div class="cat-badge">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            PDF
+          </div>
+          <svg class="cat-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+        </a>
+
+        <!-- Durin -->
+        <a href="https://drive.google.com/drive/folders/1XbgwKOC3N2QVBnNsjQ-IkdN-A-NJmZBc?usp=sharing" class="cat-card" target="_blank" rel="noopener">
+          <div class="cat-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2H2v10l9.29 9.29c.94.94 2.48.94 3.42 0l6.58-6.58c.94-.94.94-2.48 0-3.42L12 2z"/><path d="M7 7h.01"/></svg>
+          </div>
+          <div class="cat-info">
+            <h3>Durin</h3>
+            <span class="cat-tag">Plásticos · Construção</span>
+          </div>
+          <div class="cat-badge cat-badge-folder">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 01-2 2H4a2 2 0 01-2-2V5a2 2 0 012-2h5l2 3h9a2 2 0 012 2z"/></svg>
+            Pasta
+          </div>
+          <svg class="cat-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+        </a>
+
+        <!-- Martins -->
+        <a href="https://drive.google.com/drive/folders/1FSHWTZQBKAkRwpuZfRXvWeRUHkCDMkb5" class="cat-card" target="_blank" rel="noopener">
+          <div class="cat-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          </div>
+          <div class="cat-info">
+            <h3>Martins</h3>
+            <span class="cat-tag">Distribuição · Atacado</span>
+          </div>
+          <div class="cat-badge cat-badge-folder">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 01-2 2H4a2 2 0 01-2-2V5a2 2 0 012-2h5l2 3h9a2 2 0 012 2z"/></svg>
+            Pasta
+          </div>
+          <svg class="cat-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+        </a>
+
+        <!-- Fiolux -->
+        <a href="https://drive.google.com/file/d/1g1xsmZpQX8uFe0VnIakQ7sQcxXOCgydx/view?usp=sharing" class="cat-card" target="_blank" rel="noopener">
+          <div class="cat-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/></svg>
+          </div>
+          <div class="cat-info">
+            <h3>Fiolux</h3>
+            <span class="cat-tag">Transformadores · Elétrico</span>
+          </div>
+          <div class="cat-badge">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            PDF
+          </div>
+          <svg class="cat-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+        </a>
+
+        <!-- Brasforma -->
+        <a href="https://drive.google.com/file/d/195fDSbFd2sLcyyRW7Vh839zCMPripTd-/view?usp=sharing" class="cat-card" target="_blank" rel="noopener">
+          <div class="cat-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg>
+          </div>
+          <div class="cat-info">
+            <h3>Brasforma</h3>
+            <span class="cat-tag">Suportes · Organização</span>
+          </div>
+          <div class="cat-badge">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            PDF
+          </div>
+          <svg class="cat-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+        </a>
+
+        <!-- CTA WhatsApp -->
+        <div class="cat-card cat-wpp">
+          <div class="cat-icon cat-icon-wpp">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          </div>
+          <div class="cat-info">
+            <h3>Precisa de ajuda?</h3>
+            <span class="cat-tag">Atendimento direto</span>
+          </div>
+          <a href="https://wa.me/5551991798036" class="btn btn-primary btn-sm" target="_blank" rel="noopener" style="margin-left:auto;white-space:nowrap;">Falar agora</a>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== SEGMENTOS ========== -->
+  <section class="segmentos" id="segmentos">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Clientes</span>
+        <h2 class="section-title">Segmentos <span class="gold">atendidos</span></h2>
+        <p class="section-subtitle">Do varejo ao serviço especializado — atendemos quem precisa de qualidade e agilidade.</p>
+      </div>
+      <div class="segmentos-grid">
+
+        <div class="segmento-card reveal">
+          <div class="segmento-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          </div>
+          <h3>Materiais de Construção e Ferragem</h3>
+          <p>Lojas e distribuidores de materiais de construção, ferragens e insumos para obras residenciais e comerciais.</p>
+          <span class="segmento-badge">Principal</span>
+        </div>
+
+        <div class="segmento-card reveal">
+          <div class="segmento-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2a10 10 0 100 20A10 10 0 0012 2z"/><path d="M12 6v6l4 2"/></svg>
+          </div>
+          <h3>Agropecuária</h3>
+          <p>Estabelecimentos agropecuários que demandam ferragens, produtos de uso geral e materiais para instalações rurais.</p>
+        </div>
+
+        <div class="segmento-card reveal">
+          <div class="segmento-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          </div>
+          <h3>Bazar e Varejo</h3>
+          <p>Lojas de varejo, bazar e comércio em geral que trabalham com produtos do portfólio Martins e demais marcas.</p>
+        </div>
+
+        <div class="segmento-card reveal">
+          <div class="segmento-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="7" width="20" height="15" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/><line x1="12" y1="12" x2="12" y2="16"/><line x1="10" y1="14" x2="14" y2="14"/></svg>
+          </div>
+          <h3>Construtoras</h3>
+          <p>Construtoras e empreiteiras que precisam de fornecimento confiável de materiais para obras de médio e grande porte.</p>
+        </div>
+
+        <div class="segmento-card reveal">
+          <div class="segmento-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 8h14M5 8a2 2 0 110-4h14a2 2 0 110 4M5 8v10a2 2 0 002 2h10a2 2 0 002-2V8m-9 4h4"/></svg>
+          </div>
+          <h3>Atacadistas</h3>
+          <p>Distribuidores e atacadistas que compram em grandes volumes e precisam de condições diferenciadas e portfólio amplo.</p>
+        </div>
+
+        <div class="segmento-card reveal">
+          <div class="segmento-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><path d="M9 22V12h6v10"/><path d="M9 12h6"/></svg>
+          </div>
+          <h3>Home Center</h3>
+          <p>Grandes lojas e redes de home center que demandam reposição constante e variedade de produtos para construção e organização.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== GALERIA / INSTAGRAM ========== -->
+  <section class="galeria" id="galeria">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Galeria de Produtos</span>
+        <h2 class="section-title">Veja na <span class="gold">prática</span></h2>
+        <p class="section-subtitle">Produtos, lançamentos e novidades. Acompanhe também pelo Instagram.</p>
+      </div>
+
+      <!-- Grid de fotos -->
+      <div class="galeria-grid reveal" id="galeriaGrid">
+
+        <!-- As fotos são carregadas pelo script.js da pasta fotos/ -->
+        <!-- Enquanto não há fotos, exibe placeholder com instrução -->
+        <div class="galeria-vazio" id="galeriaVazio">
+          <div class="galeria-vazio-icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+          </div>
+          <h3>Adicione suas fotos</h3>
+          <p>Coloque imagens na pasta <code>fotos/</code> dentro da pasta <strong>Site Paim</strong> e elas aparecerão aqui automaticamente.</p>
+          <p class="galeria-vazio-formatos">Formatos aceitos: JPG, JPEG, PNG, WEBP</p>
+        </div>
+
+      </div>
+
+      <!-- Rodapé com link Instagram -->
+      <div class="galeria-footer reveal">
+        <a href="https://instagram.com/representantepaim" class="btn btn-outline btn-instagram" target="_blank" rel="noopener">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          Ver mais no @representantepaim
+        </a>
+      </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Fechar">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <button class="lightbox-prev" id="lightboxPrev" aria-label="Anterior">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+      </button>
+      <div class="lightbox-img-wrap">
+        <img src="" alt="Foto produto" id="lightboxImg" />
+      </div>
+      <button class="lightbox-next" id="lightboxNext" aria-label="Próxima">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+      </button>
+      <div class="lightbox-counter" id="lightboxCounter"></div>
+    </div>
+  </section>
+
+  <!-- ========== CONTATO ========== -->
+  <section class="contato" id="contato">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Fale conosco</span>
+        <h2 class="section-title">Vamos <span class="gold">conversar?</span></h2>
+        <p class="section-subtitle">Escolha o canal que preferir ou preencha o formulário — respondemos rapidinho.</p>
+      </div>
+      <div class="contato-grid">
+
+        <!-- Canais -->
+        <div class="contato-canais reveal">
+          <h3 class="canais-title">Canais de atendimento</h3>
+
+          <a href="https://wa.me/5551991798036" class="canal-item" target="_blank" rel="noopener">
+            <div class="canal-icon canal-whatsapp">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            </div>
+            <div class="canal-info">
+              <span class="canal-label">WhatsApp</span>
+              <span class="canal-value">(51) 99179-8036</span>
+            </div>
+            <svg class="canal-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
+          </a>
+
+          <a href="https://instagram.com/representantepaim" class="canal-item" target="_blank" rel="noopener">
+            <div class="canal-icon canal-instagram">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </div>
+            <div class="canal-info">
+              <span class="canal-label">Instagram</span>
+              <span class="canal-value">@representantepaim</span>
+            </div>
+            <svg class="canal-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
+          </a>
+
+          <div class="canal-item canal-localizacao">
+            <div class="canal-icon canal-local">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div class="canal-info">
+              <span class="canal-label">Localização</span>
+              <span class="canal-value">Gravataí · Porto Alegre · Cachoeirinha — RS</span>
+            </div>
+          </div>
+
+          <div class="contato-disclaimer">
+            <p>Atendimento de segunda a sexta, das 8h às 18h. Retorno garantido em até 24 horas úteis.</p>
+          </div>
+        </div>
+
+        <!-- Formulário -->
+        <div class="contato-form-wrapper reveal">
+          <form class="contato-form" id="contatoForm">
+            <h3 class="form-title">Envie sua mensagem</h3>
+            <div class="form-group">
+              <label for="nome">Nome *</label>
+              <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required />
+            </div>
+            <div class="form-group">
+              <label for="whatsapp">WhatsApp *</label>
+              <input type="tel" id="whatsapp" name="whatsapp" placeholder="(51) 99999-9999" required />
+            </div>
+            <div class="form-group">
+              <label for="empresa">Empresa</label>
+              <input type="text" id="empresa" name="empresa" placeholder="Nome da sua empresa" />
+            </div>
+            <div class="form-group">
+              <label for="segmento">Segmento *</label>
+              <select id="segmento" name="segmento" required>
+                <option value="" disabled selected>Selecione seu segmento</option>
+                <option value="Materiais de Construção e Ferragem">Materiais de Construção e Ferragem</option>
+                <option value="Agropecuária">Agropecuária</option>
+                <option value="Bazar e Varejo">Bazar e Varejo</option>
+                <option value="Construtora">Construtora</option>
+                <option value="Prestador de Serviços">Prestador de Serviços (Serralheiro, Funileiro, Mecânico...)</option>
+                <option value="Outro">Outro</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="mensagem">Mensagem *</label>
+              <textarea id="mensagem" name="mensagem" rows="4" placeholder="Descreva o que você precisa..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+              Enviar via WhatsApp
+            </button>
+            <p class="form-note">Ao enviar, você será direcionado ao WhatsApp com sua mensagem pré-preenchida.</p>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#hero" class="footer-logo">PAIM<span class="logo-dot">.</span></a>
+          <p class="footer-desc">Representante Comercial Autônomo de Materiais de Construção e Ferragem no Rio Grande do Sul.</p>
+          <div class="footer-socials">
+            <a href="https://wa.me/5551991798036" class="social-link" target="_blank" rel="noopener" aria-label="WhatsApp">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            </a>
+            <a href="https://instagram.com/representantepaim" class="social-link" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#marcas">Marcas</a></li>
+            <li><a href="#segmentos">Segmentos</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Marcas</h4>
+          <ul>
+            <li><a href="https://metaisrainha.com.br/" target="_blank" rel="noopener">Rainha Metais</a></li>
+            <li><a href="https://durin.com.br/br/" target="_blank" rel="noopener">Durin</a></li>
+            <li><a href="https://www.martinsatacado.com.br/" target="_blank" rel="noopener">Martins</a></li>
+            <li><a href="https://fiolux.com.br/" target="_blank" rel="noopener">Fiolux</a></li>
+            <li><a href="https://brasforma.com.br/pt/home/" target="_blank" rel="noopener">Brasforma</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contato</h4>
+          <a href="https://wa.me/5551991798036" target="_blank" rel="noopener">(51) 99179-8036</a>
+          <a href="https://instagram.com/representantepaim" target="_blank" rel="noopener">@representantepaim</a>
+          <span>Gravataí · Porto Alegre · Cachoeirinha — RS</span>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 Representante Paim — Luccas Paim. Todos os direitos reservados.</span>
+        <span class="footer-tag">Materiais de Construção · Ferragem · RS</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/5551991798036" class="whatsapp-float" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+    <span class="float-tooltip">Fale comigo!</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
