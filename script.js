@@ -6,7 +6,7 @@
 'use strict';
 
 /* ============================================================
-   0-A. GALERIA DE FOTOS — carrega imagens da pasta fotos/
+   0-A. GALERIA COVERFLOW 3D — carrega imagens da pasta fotos/
    ============================================================
    COMO ADICIONAR FOTOS:
    1. Coloque as imagens na pasta "fotos/" dentro de "Site Paim"
@@ -15,48 +15,176 @@
    ============================================================ */
 
 const FOTOS_GALERIA = [
-  'WhatsApp Image 2026-03-28 at 22.58.02.jpeg', // esquerda
-  'Insta.png',                                   // meio
-  'WhatsApp Image 2026-03-28 at 22.59.03.jpeg', // direita
+  'WhatsApp Image 2026-03-28 at 22.58.02.jpeg',
+  'Insta.png',
+  'WhatsApp Image 2026-03-28 at 22.59.03.jpeg',
+  'WhatsApp Image 2026-07-16 at 18.27.59.jpeg',
+  'WhatsApp Image 2026-07-16 at 18.27.59 (1).jpeg',
+  'WhatsApp Image 2026-07-16 at 18.27.59 (2).jpeg',
+  'WhatsApp Image 2026-07-16 at 18.28.00 (1).jpeg',
+  'WhatsApp Image 2026-07-16 at 18.31.44.jpeg',
+  'WhatsApp Image 2026-07-16 at 18.31.44 (1).jpeg',
+  'WhatsApp Image 2026-07-16 at 18.31.44 (2).jpeg',
+  'WhatsApp Image 2026-07-16 at 18.31.44 (3).jpeg',
+  'WhatsApp Image 2026-07-16 at 18.41.32.jpeg',
 ];
 
-const galeriaGrid     = document.getElementById('galeriaGrid');
-const galeriaVazio    = document.getElementById('galeriaVazio');
-const lightbox        = document.getElementById('lightbox');
-const lightboxImg     = document.getElementById('lightboxImg');
-const lightboxClose   = document.getElementById('lightboxClose');
-const lightboxPrev    = document.getElementById('lightboxPrev');
-const lightboxNext    = document.getElementById('lightboxNext');
-const lightboxCounter = document.getElementById('lightboxCounter');
+const orbitStage       = document.getElementById('galeriaOrbitStage');
+const orbitEl          = document.getElementById('galeriaOrbit');
+const orbitPrevBtn     = document.getElementById('galeriaOrbitPrev');
+const orbitNextBtn     = document.getElementById('galeriaOrbitNext');
+const galeriaVazio     = document.getElementById('galeriaVazio');
+const lightbox         = document.getElementById('lightbox');
+const lightboxImg      = document.getElementById('lightboxImg');
+const lightboxClose    = document.getElementById('lightboxClose');
+const lightboxPrev     = document.getElementById('lightboxPrev');
+const lightboxNext     = document.getElementById('lightboxNext');
+const lightboxCounter  = document.getElementById('lightboxCounter');
 
 let fotoAtual = 0;
 let fotosCarregadas = [];
+let orbitItems = [];
+let trackOffset = 0;
+let itemStep = 244;
+let totalWidth = 0;
+let autoRotate = true;
+let dragging = false;
+let dragMoved = false;
+let dragStartX = 0;
+let dragStartOffset = 0;
+let rafId = null;
+let tweenId = null;
+
+function getItemStep() {
+  return window.innerWidth < 640 ? 166 : 248;
+}
 
 function renderizarGaleria() {
-  if (!galeriaGrid) return;
+  if (!orbitEl) return;
   if (FOTOS_GALERIA.length === 0) {
+    if (orbitStage) orbitStage.style.display = 'none';
     if (galeriaVazio) galeriaVazio.style.display = 'flex';
     return;
   }
+  if (orbitStage) orbitStage.style.display = '';
   if (galeriaVazio) galeriaVazio.style.display = 'none';
   fotosCarregadas = FOTOS_GALERIA;
 
-  FOTOS_GALERIA.forEach((arquivo, index) => {
-    const div = document.createElement('div');
-    div.className = 'galeria-foto';
-    div.setAttribute('tabindex', '0');
-    div.setAttribute('role', 'button');
-    div.setAttribute('aria-label', 'Ver foto ampliada');
-    div.innerHTML = `
-      <img src="fotos/${arquivo}" alt="Produto ${index + 1}" loading="lazy" />
-      <div class="galeria-foto-overlay">
-        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
-      </div>`;
-    div.addEventListener('click', () => abrirLightbox(index));
-    div.addEventListener('keydown', (e) => { if (e.key === 'Enter') abrirLightbox(index); });
-    galeriaGrid.insertBefore(div, galeriaVazio);
+  itemStep = getItemStep();
+  totalWidth = itemStep * fotosCarregadas.length;
+
+  orbitEl.innerHTML = '';
+  orbitItems = fotosCarregadas.map((arquivo, index) => {
+    const item = document.createElement('div');
+    item.className = 'galeria-orbit-item';
+    item.setAttribute('tabindex', '0');
+    item.setAttribute('role', 'button');
+    item.setAttribute('aria-label', 'Ver foto ampliada');
+    item.innerHTML = `<img src="fotos/${arquivo}" alt="Produto ${index + 1}" loading="lazy" draggable="false" />`;
+    item.addEventListener('click', () => { if (!dragMoved) abrirLightbox(index); });
+    item.addEventListener('keydown', (e) => { if (e.key === 'Enter') abrirLightbox(index); });
+    orbitEl.appendChild(item);
+    return item;
+  });
+
+  aplicarPosicoes();
+}
+
+/* Posiciona cada foto ao longo da esteira, com efeito coverflow (rotação/escala conforme a distância do centro) */
+function aplicarPosicoes() {
+  if (!orbitItems.length || !totalWidth) return;
+  const half = totalWidth / 2;
+
+  orbitItems.forEach((item, index) => {
+    const raw = index * itemStep - trackOffset;
+    const x = ((raw + half) % totalWidth + totalWidth) % totalWidth - half;
+    const dist = Math.abs(x);
+    const rotateY = Math.max(-55, Math.min(55, -x / 3.2));
+    const scale = Math.max(0.62, 1 - dist / 900);
+    const opacity = Math.max(0.35, 1 - dist / 620);
+    const z = -Math.min(dist * 0.6, 260);
+    const zIndex = 1000 - Math.round(dist);
+
+    item.style.transform = `translateX(${x}px) translateZ(${z}px) rotateY(${rotateY}deg) scale(${scale})`;
+    item.style.opacity = opacity;
+    item.style.zIndex = zIndex;
   });
 }
+
+function tickOrbit() {
+  if (autoRotate && !dragging && fotosCarregadas.length > 1) {
+    trackOffset += 0.5;
+    aplicarPosicoes();
+  }
+  rafId = requestAnimationFrame(tickOrbit);
+}
+
+function animarOffsetPara(target, duracao) {
+  if (tweenId) cancelAnimationFrame(tweenId);
+  const start = trackOffset;
+  const delta = target - start;
+  const t0 = performance.now();
+
+  function passo(now) {
+    const p = Math.min(1, (now - t0) / duracao);
+    const ease = 1 - Math.pow(1 - p, 3);
+    trackOffset = start + delta * ease;
+    aplicarPosicoes();
+    if (p < 1) tweenId = requestAnimationFrame(passo);
+  }
+  tweenId = requestAnimationFrame(passo);
+}
+
+function onOrbitPointerDown(e) {
+  dragging = true;
+  dragMoved = false;
+  dragStartX = e.clientX;
+  dragStartOffset = trackOffset;
+  orbitEl.classList.add('dragging');
+  orbitEl.setPointerCapture(e.pointerId);
+}
+
+function onOrbitPointerMove(e) {
+  if (!dragging) return;
+  const delta = e.clientX - dragStartX;
+  if (Math.abs(delta) > 4) dragMoved = true;
+  trackOffset = dragStartOffset - delta;
+  aplicarPosicoes();
+}
+
+function onOrbitPointerUp() {
+  dragging = false;
+  if (orbitEl) orbitEl.classList.remove('dragging');
+}
+
+if (orbitEl) {
+  orbitEl.addEventListener('pointerdown', onOrbitPointerDown);
+  orbitEl.addEventListener('pointermove', onOrbitPointerMove);
+  orbitEl.addEventListener('pointerup', onOrbitPointerUp);
+  orbitEl.addEventListener('pointerleave', onOrbitPointerUp);
+  orbitEl.addEventListener('mouseenter', () => { autoRotate = false; });
+  orbitEl.addEventListener('mouseleave', () => { autoRotate = true; });
+}
+
+if (orbitPrevBtn) {
+  orbitPrevBtn.addEventListener('click', () => {
+    if (!fotosCarregadas.length) return;
+    animarOffsetPara(trackOffset - itemStep, 350);
+  });
+}
+
+if (orbitNextBtn) {
+  orbitNextBtn.addEventListener('click', () => {
+    if (!fotosCarregadas.length) return;
+    animarOffsetPara(trackOffset + itemStep, 350);
+  });
+}
+
+let resizeTimeout;
+window.addEventListener('resize', () => {
+  clearTimeout(resizeTimeout);
+  resizeTimeout = setTimeout(renderizarGaleria, 200);
+});
 
 function abrirLightbox(index) {
   fotoAtual = index;
@@ -99,6 +227,7 @@ document.addEventListener('keydown', (e) => {
 });
 
 renderizarGaleria();
+if (orbitEl && fotosCarregadas.length > 0) rafId = requestAnimationFrame(tickOrbit);
 
 /* ============================================================
    0. MODAL CATÁLOGOS

@@ -1212,65 +1212,171 @@ body::after {
   background: linear-gradient(90deg, transparent, var(--border-gold), transparent);
 }
 
-/* Grid de fotos */
-.galeria-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 16px;
-  margin-bottom: 32px;
-  align-items: start;
+/* ============================================================
+   GALERIA — CARROSSEL 3D ORBITAL
+   ============================================================ */
+
+.galeria-orbit-stage {
+  position: relative;
+  width: 100%;
+  max-width: 1040px;
+  height: 340px;
+  margin: 0 auto 20px;
+  perspective: 1400px;
+  overflow: hidden;
 }
 
-/* Card de foto individual */
-.galeria-foto {
-  position: relative;
-  overflow: hidden;
+.galeria-orbit {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 0;
+  height: 100%;
+  transform-style: preserve-3d;
+  cursor: grab;
+  touch-action: pan-y;
+}
+
+.galeria-orbit.dragging {
+  cursor: grabbing;
+}
+
+.galeria-orbit-item {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 220px;
+  height: 280px;
+  margin: -140px 0 0 -110px;
   border-radius: var(--radius-lg);
-  cursor: pointer;
+  overflow: hidden;
   border: 1px solid var(--border-gold);
   background: var(--surface);
-  width: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+  backface-visibility: hidden;
+  cursor: pointer;
+  will-change: transform, opacity;
+  transition: box-shadow 0.3s ease, border-color 0.3s ease;
 }
 
-.galeria-foto img {
+.galeria-orbit-item img {
   width: 100%;
-  height: auto;
-  max-height: 600px;
-  object-fit: contain;
-  object-position: center;
+  height: 100%;
+  object-fit: cover;
   display: block;
-  transition: transform 0.5s ease;
-  padding: 0;
+  pointer-events: none;
+  user-select: none;
 }
 
-.galeria-foto:hover img {
-  transform: scale(1.02);
+.galeria-orbit-item:hover,
+.galeria-orbit-item:focus-visible {
+  border-color: var(--gold-500);
+  box-shadow: var(--glow-gold), 0 20px 50px rgba(0,0,0,0.5);
+  outline: none;
 }
 
-.galeria-foto-overlay {
+.galeria-orbit-glow {
   position: absolute;
-  inset: 0;
-  background: rgba(11, 26, 46, 0.55);
+  top: 50%;
+  left: 50%;
+  width: 320px;
+  height: 320px;
+  transform: translate(-50%, -50%);
+  background: radial-gradient(circle, rgba(232,160,32,0.14) 0%, transparent 70%);
+  pointer-events: none;
+  z-index: -1;
+}
+
+.galeria-orbit-nav {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: space-between;
+  transform: translateY(-50%);
+  padding: 0 4px;
+  pointer-events: none;
+}
+
+.orbit-nav-btn {
+  pointer-events: auto;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid var(--border-gold);
+  background: rgba(16, 31, 51, 0.7);
+  color: var(--gold-500);
   display: flex;
   align-items: center;
   justify-content: center;
-  opacity: 0;
-  transition: opacity 0.3s ease;
-  backdrop-filter: blur(2px);
+  cursor: pointer;
+  transition: var(--transition);
+  backdrop-filter: blur(4px);
+}
+
+.orbit-nav-btn:hover {
+  background: rgba(232, 160, 32, 0.15);
+  box-shadow: var(--glow-gold-sm);
+}
+
+.galeria-orbit-hint {
+  text-align: center;
+  font-size: 12px;
+  letter-spacing: 0.05em;
+  color: var(--cream-dim);
+  opacity: 0.6;
+  margin-bottom: 32px;
+}
+
+@media (max-width: 640px) {
+  .galeria-orbit-stage { height: 260px; }
+  .galeria-orbit-item {
+    width: 150px;
+    height: 195px;
+    margin: -98px 0 0 -75px;
+  }
+}
+
+/* ============================================================
+   FEED INSTAGRAM
+   ============================================================ */
+
+.instagram-feed-block {
+  max-width: 640px;
+  margin: 0 auto;
+  background: var(--surface);
+  border: 1px solid var(--border-gold);
+  border-radius: var(--radius-xl);
+  padding: 32px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.instagram-feed-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
   color: var(--gold-500);
+  font-weight: 600;
+  font-size: 14px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
 }
 
-.galeria-foto:hover .galeria-foto-overlay {
-  opacity: 1;
+.instagram-feed-placeholder {
+  border: 1px dashed var(--border-gold);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  width: 100%;
 }
 
-/* Todas as fotos ocupam 1 coluna, tamanho natural */
-.galeria-foto:first-child {
-  grid-column: span 1;
-  grid-row: span 1;
+.instagram-feed-placeholder p {
+  font-size: 14px;
+  color: var(--cream-dim);
 }
 
 /* Estado vazio */

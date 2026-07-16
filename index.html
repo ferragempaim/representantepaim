@@ -9,6 +9,9 @@
   <meta property="og:type" content="website" />
   <title>Representante Paim — Materiais de Construção e Ferragem | RS</title>
 
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -16,6 +19,9 @@
 
   <!-- Styles -->
   <link rel="stylesheet" href="style.css" />
+
+  <!-- Elfsight Instagram Feed -->
+  <script src="https://elfsightcdn.com/platform.js" async></script>
 </head>
 <body>
 
@@ -27,10 +33,10 @@
         <span></span><span></span><span></span>
       </button>
       <ul class="nav-links" id="navLinks">
+        <li><a href="#galeria" class="nav-link">Galeria</a></li>
         <li><a href="#sobre" class="nav-link">Sobre</a></li>
         <li><a href="#marcas" class="nav-link">Marcas</a></li>
         <li><a href="#segmentos" class="nav-link">Segmentos</a></li>
-        <li><a href="#galeria" class="nav-link">Galeria</a></li>
         <li><a href="#contato" class="nav-link">Contato</a></li>
         <li>
           <a href="https://wa.me/5551991798036" class="btn btn-nav" target="_blank" rel="noopener">
@@ -68,8 +74,8 @@
       </div>
       <div class="hero-stats">
         <div class="stat-item">
-          <span class="stat-number">5+</span>
-          <span class="stat-label">Marcas representadas</span>
+          <span class="stat-number">400+</span>
+          <span class="stat-label">Parceiros</span>
         </div>
         <div class="stat-divider"></div>
         <div class="stat-item">
@@ -91,6 +97,74 @@
           <span class="emblem-sub">Representante Comercial</span>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- ========== GALERIA / INSTAGRAM ========== -->
+  <section class="galeria" id="galeria">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Galeria de Produtos</span>
+        <h2 class="section-title">Veja na <span class="gold">prática</span></h2>
+        <p class="section-subtitle">Produtos, lançamentos e novidades. Acompanhe também pelo Instagram.</p>
+      </div>
+
+      <!-- Carrossel 3D orbital de fotos -->
+      <div class="galeria-orbit-stage reveal" id="galeriaOrbitStage">
+        <div class="galeria-orbit" id="galeriaOrbit"></div>
+        <div class="galeria-orbit-glow"></div>
+        <div class="galeria-orbit-nav">
+          <button type="button" class="orbit-nav-btn" id="galeriaOrbitPrev" aria-label="Girar para a esquerda">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <button type="button" class="orbit-nav-btn" id="galeriaOrbitNext" aria-label="Girar para a direita">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </div>
+        <p class="galeria-orbit-hint">Arraste para ver mais fotos</p>
+      </div>
+
+      <!-- Estado vazio (sem fotos em fotos/) -->
+      <div class="galeria-vazio" id="galeriaVazio" style="display:none;">
+        <div class="galeria-vazio-icon">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+        </div>
+        <h3>Adicione suas fotos</h3>
+        <p>Coloque imagens na pasta <code>fotos/</code> dentro da pasta <strong>Site Paim</strong> e elas aparecerão aqui automaticamente.</p>
+        <p class="galeria-vazio-formatos">Formatos aceitos: JPG, JPEG, PNG, WEBP</p>
+      </div>
+
+      <!-- ========== FEED INSTAGRAM ========== -->
+      <div class="instagram-feed-block reveal" id="instagramFeedBlock">
+        <div class="instagram-feed-header">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          <span>Direto do Instagram</span>
+        </div>
+
+        <div class="elfsight-app-2f4989ea-3cc4-4784-8ec3-158684ba1739" data-elfsight-app-lazy></div>
+
+        <a href="https://instagram.com/representantepaim" class="btn btn-outline btn-instagram" target="_blank" rel="noopener">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          Ver mais no @representantepaim
+        </a>
+      </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Fechar">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <button class="lightbox-prev" id="lightboxPrev" aria-label="Anterior">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+      </button>
+      <div class="lightbox-img-wrap">
+        <img src="" alt="Foto produto" id="lightboxImg" />
+      </div>
+      <button class="lightbox-next" id="lightboxNext" aria-label="Próxima">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+      </button>
+      <div class="lightbox-counter" id="lightboxCounter"></div>
     </div>
   </section>
 
@@ -132,8 +206,8 @@
             <div class="diferencial-icon">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
             </div>
-            <h3>Agilidade nas respostas</h3>
-            <p>Cotações e informações entregues rapidamente para que você possa tomar decisões sem esperar.</p>
+            <h3>Agilidade</h3>
+            <p>Entrega certa, ágil e sem complicação. Do pedido ao prazo combinado.</p>
           </div>
           <div class="diferencial-card reveal">
             <div class="diferencial-icon">
@@ -197,60 +271,15 @@
           </div>
         </a>
 
-        <!-- Durin -->
-        <a href="https://durin.com.br/br/" class="marca-card reveal" target="_blank" rel="noopener">
-          <div class="marca-icon">
-            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2H2v10l9.29 9.29c.94.94 2.48.94 3.42 0l6.58-6.58c.94-.94.94-2.48 0-3.42L12 2z"/><path d="M7 7h.01"/></svg>
-          </div>
-          <div class="marca-info">
-            <h3 class="marca-nome">Durin</h3>
-            <p class="marca-desc">Indústria de plásticos com mais de 3.200 produtos para construção, casa e jardim, irrigação, acabamento e decoração. Soluções plásticas para todas as fases da obra.</p>
-            <span class="marca-tag">Plásticos · Construção</span>
-          </div>
-          <div class="marca-arrow">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
-          </div>
-        </a>
-
         <!-- Martins -->
         <a href="https://www.martinsatacado.com.br/" class="marca-card reveal" target="_blank" rel="noopener">
           <div class="marca-icon">
             <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
           </div>
           <div class="marca-info">
-            <h3 class="marca-nome">Martins</h3>
+            <h3 class="marca-nome">Atacado Martins</h3>
             <p class="marca-desc">Distribuição e atacado com portfólio amplo para varejistas, lojistas e revendedores de diversas categorias.</p>
             <span class="marca-tag">Distribuição · Atacado</span>
-          </div>
-          <div class="marca-arrow">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
-          </div>
-        </a>
-
-        <!-- Fiolux -->
-        <a href="https://fiolux.com.br/" class="marca-card reveal" target="_blank" rel="noopener">
-          <div class="marca-icon">
-            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
-          </div>
-          <div class="marca-info">
-            <h3 class="marca-nome">Fiolux</h3>
-            <p class="marca-desc">Transformadores, extensões e filtros de linha com qualidade e segurança para uso residencial, comercial e industrial.</p>
-            <span class="marca-tag">Transformadores · Extensões · Filtros</span>
-          </div>
-          <div class="marca-arrow">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
-          </div>
-        </a>
-
-        <!-- Brasforma -->
-        <a href="https://brasforma.com.br/pt/home/" class="marca-card reveal" target="_blank" rel="noopener">
-          <div class="marca-icon">
-            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg>
-          </div>
-          <div class="marca-info">
-            <h3 class="marca-nome">Brasforma</h3>
-            <p class="marca-desc">Suportes para TV, monitor e micro-ondas, mão francesa, prateleiras e linha completa de organização para o lar e o comércio.</p>
-            <span class="marca-tag">Suportes · Prateleiras · Organização</span>
           </div>
           <div class="marca-arrow">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
@@ -308,29 +337,13 @@
           <svg class="cat-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
         </a>
 
-        <!-- Durin -->
-        <a href="https://drive.google.com/drive/folders/1XbgwKOC3N2QVBnNsjQ-IkdN-A-NJmZBc?usp=sharing" class="cat-card" target="_blank" rel="noopener">
-          <div class="cat-icon">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2H2v10l9.29 9.29c.94.94 2.48.94 3.42 0l6.58-6.58c.94-.94.94-2.48 0-3.42L12 2z"/><path d="M7 7h.01"/></svg>
-          </div>
-          <div class="cat-info">
-            <h3>Durin</h3>
-            <span class="cat-tag">Plásticos · Construção</span>
-          </div>
-          <div class="cat-badge cat-badge-folder">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 01-2 2H4a2 2 0 01-2-2V5a2 2 0 012-2h5l2 3h9a2 2 0 012 2z"/></svg>
-            Pasta
-          </div>
-          <svg class="cat-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
-        </a>
-
-        <!-- Martins -->
+        <!-- Pasta Martins -->
         <a href="https://drive.google.com/drive/folders/1FSHWTZQBKAkRwpuZfRXvWeRUHkCDMkb5" class="cat-card" target="_blank" rel="noopener">
           <div class="cat-icon">
             <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
           </div>
           <div class="cat-info">
-            <h3>Martins</h3>
+            <h3>Pasta Martins</h3>
             <span class="cat-tag">Distribuição · Atacado</span>
           </div>
           <div class="cat-badge cat-badge-folder">
@@ -340,30 +353,14 @@
           <svg class="cat-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
         </a>
 
-        <!-- Fiolux -->
-        <a href="https://drive.google.com/file/d/1g1xsmZpQX8uFe0VnIakQ7sQcxXOCgydx/view?usp=sharing" class="cat-card" target="_blank" rel="noopener">
+        <!-- Completo Martins -->
+        <a href="https://drive.google.com/file/d/1Yqyvln38hlswh7tu7Ajy96rfRlLJ8OdA/view?usp=sharing" class="cat-card" target="_blank" rel="noopener">
           <div class="cat-icon">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/></svg>
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
           </div>
           <div class="cat-info">
-            <h3>Fiolux</h3>
-            <span class="cat-tag">Transformadores · Elétrico</span>
-          </div>
-          <div class="cat-badge">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
-            PDF
-          </div>
-          <svg class="cat-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
-        </a>
-
-        <!-- Brasforma -->
-        <a href="https://drive.google.com/file/d/195fDSbFd2sLcyyRW7Vh839zCMPripTd-/view?usp=sharing" class="cat-card" target="_blank" rel="noopener">
-          <div class="cat-icon">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg>
-          </div>
-          <div class="cat-info">
-            <h3>Brasforma</h3>
-            <span class="cat-tag">Suportes · Organização</span>
+            <h3>Completo Martins</h3>
+            <span class="cat-tag">Distribuição · Atacado</span>
           </div>
           <div class="cat-badge">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
@@ -448,58 +445,6 @@
         </div>
 
       </div>
-    </div>
-  </section>
-
-  <!-- ========== GALERIA / INSTAGRAM ========== -->
-  <section class="galeria" id="galeria">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-tag">Galeria de Produtos</span>
-        <h2 class="section-title">Veja na <span class="gold">prática</span></h2>
-        <p class="section-subtitle">Produtos, lançamentos e novidades. Acompanhe também pelo Instagram.</p>
-      </div>
-
-      <!-- Grid de fotos -->
-      <div class="galeria-grid reveal" id="galeriaGrid">
-
-        <!-- As fotos são carregadas pelo script.js da pasta fotos/ -->
-        <!-- Enquanto não há fotos, exibe placeholder com instrução -->
-        <div class="galeria-vazio" id="galeriaVazio">
-          <div class="galeria-vazio-icon">
-            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
-          </div>
-          <h3>Adicione suas fotos</h3>
-          <p>Coloque imagens na pasta <code>fotos/</code> dentro da pasta <strong>Site Paim</strong> e elas aparecerão aqui automaticamente.</p>
-          <p class="galeria-vazio-formatos">Formatos aceitos: JPG, JPEG, PNG, WEBP</p>
-        </div>
-
-      </div>
-
-      <!-- Rodapé com link Instagram -->
-      <div class="galeria-footer reveal">
-        <a href="https://instagram.com/representantepaim" class="btn btn-outline btn-instagram" target="_blank" rel="noopener">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
-          Ver mais no @representantepaim
-        </a>
-      </div>
-    </div>
-
-    <!-- Lightbox -->
-    <div class="lightbox" id="lightbox">
-      <button class="lightbox-close" id="lightboxClose" aria-label="Fechar">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-      </button>
-      <button class="lightbox-prev" id="lightboxPrev" aria-label="Anterior">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
-      </button>
-      <div class="lightbox-img-wrap">
-        <img src="" alt="Foto produto" id="lightboxImg" />
-      </div>
-      <button class="lightbox-next" id="lightboxNext" aria-label="Próxima">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
-      </button>
-      <div class="lightbox-counter" id="lightboxCounter"></div>
     </div>
   </section>
 
@@ -627,10 +572,7 @@
           <h4>Marcas</h4>
           <ul>
             <li><a href="https://metaisrainha.com.br/" target="_blank" rel="noopener">Rainha Metais</a></li>
-            <li><a href="https://durin.com.br/br/" target="_blank" rel="noopener">Durin</a></li>
-            <li><a href="https://www.martinsatacado.com.br/" target="_blank" rel="noopener">Martins</a></li>
-            <li><a href="https://fiolux.com.br/" target="_blank" rel="noopener">Fiolux</a></li>
-            <li><a href="https://brasforma.com.br/pt/home/" target="_blank" rel="noopener">Brasforma</a></li>
+            <li><a href="https://www.martinsatacado.com.br/" target="_blank" rel="noopener">Atacado Martins</a></li>
           </ul>
         </div>
         <div class="footer-contact">
